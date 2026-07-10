@@ -104,33 +104,13 @@ export default function Hero() {
           <div className="flex-shrink-0 animate-fade-in">
             <div className="relative">
               <div className="absolute inset-0 bg-gradient-to-br from-primary-500 to-cyan-500 rounded-full blur-2xl opacity-20 animate-pulse"></div>
-              <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full border-4 border-white dark:border-gray-800 shadow-2xl overflow-hidden bg-slate-950">
-                <div className="absolute inset-0 bg-gradient-to-br from-slate-900 to-slate-700 opacity-95"></div>
-                <div className="relative w-full h-full p-5 flex flex-col justify-between text-white">
-                  <div>
-                    <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-xs uppercase tracking-[0.2em] font-semibold">
-                      Portfolio
-                    </span>
-                  </div>
-
-                  <div className="space-y-3">
-                    <div className="h-4 rounded-full bg-white/20 w-5/6"></div>
-                    <div className="h-4 rounded-full bg-white/20 w-4/6"></div>
-                    <div className="h-4 rounded-full bg-white/20 w-3/6"></div>
-                  </div>
-
-                  <div className="flex flex-col gap-3">
-                    <div className="flex items-center justify-between text-xs text-slate-300">
-                      <span>React UI</span>
-                      <span className="rounded-full bg-emerald-500/20 px-2 py-1">Live</span>
-                    </div>
-                    <div className="flex items-center justify-between text-xs text-slate-300">
-                      <span>API + Node</span>
-                      <span className="rounded-full bg-cyan-500/20 px-2 py-1">Fast</span>
-                    </div>
-                  </div>
-                </div>
-                <div className="absolute inset-0 rounded-full border border-white/5 pointer-events-none"></div>
+              <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full border-4 border-white dark:border-gray-800 shadow-2xl overflow-hidden">
+                <img
+                  src="/og-image.png"
+                  alt="Purval Kanade"
+                  className="w-full h-full object-cover rounded-full"
+                />
+                <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary-600/10 to-cyan-600/10"></div>
               </div>
             </div>
           </div>
