@@ -90,7 +90,7 @@ export default function Hero() {
                 <Github className="w-6 h-6" />
               </a>
               <a
-                href="https://portfolio.com"
+                href="https://purval-kanade-portfolio.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-gray-100 dark:bg-gray-800 hover:bg-primary-100 dark:hover:bg-primary-900/30 text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 rounded-lg transition-all transform hover:scale-110"
@@ -106,7 +106,7 @@ export default function Hero() {
               <div className="absolute inset-0 bg-gradient-to-br from-primary-500 to-cyan-500 rounded-full blur-2xl opacity-20 animate-pulse"></div>
               <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96">
                 <img
-                  src="/gemini_generated_image_n8h6iqn8h6iqn8h6.png"
+                  src="/og-image.png"
                   alt="Purval Kanade"
                   className="w-full h-full object-cover rounded-full border-4 border-white dark:border-gray-800 shadow-2xl"
                 />
